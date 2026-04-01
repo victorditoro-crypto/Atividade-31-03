@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Boletim Escolar</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: linear-gradient(135deg, #e3e5e7, #03ee98);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            width: 350px;
+            text-align: center;
+        }
+
+        button {
+            margin: 5px;
+            padding: 10px;
+            cursor: pointer;
+        }
+
+        #resultado {
+            margin-top: 15px;
+            text-align: left;
+        }
+
+        .aprovado { color: green; }
+        .reprovado { color: red; }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>📘 Boletim</h1>
+
+    <input type="text" id="nomeAluno" placeholder="Nome do aluno">
+
+    <br><br>
+
+    <button onclick="cadastrarAluno()">Cadastrar</button>
+    <button onclick="buscarAluno()">Buscar</button>
+    <button onclick="adicionarNota()">+ Nota</button>
+    <button onclick="removerNota()">- Nota</button>
+
+    <br>
+
+    <button onclick="gerarBoletim()">Gerar Boletim</button>
+    <button onclick="listarAlunos()">Listar Alunos</button>
+
+    <div id="resultado"></div>
+</div>
+
+<script src="matriz.js"></script>
+<script src="for.js"></script>
+<script src="while.js"></script>
+
+</body>
+</html>
